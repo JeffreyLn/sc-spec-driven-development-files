@@ -1,4 +1,4 @@
-# Lesson 09 — Prompts
+# Lesson 10 — Prompts
 
 
 ## Prompt 1
